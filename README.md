@@ -82,7 +82,7 @@ async function getCurrencies() {
 
 ## 📸 Preview (opcional)
 
-*Adicione aqui prints da interface quando quiser.*
+<img width="2940" height="1846" alt="image" src="https://github.com/user-attachments/assets/5a73b97d-2efa-4e39-8bb1-a0516d8a3d1a" />
 
 ------------------------------------------------------------------------
 

@@ -80,7 +80,7 @@ async function getCurrencies() {
 
 ------------------------------------------------------------------------
 
-## 📸 Preview (opcional)
+## 📸 Preview
 
 <img width="2940" height="1846" alt="image" src="https://github.com/user-attachments/assets/5a73b97d-2efa-4e39-8bb1-a0516d8a3d1a" />
 
@@ -89,12 +89,5 @@ async function getCurrencies() {
 ## 🧑‍💻 Autor
 
 **Gustavo Laureth**\
-Desenvolvedor Front-End & estudante de Análise e Desenvolvimento de
+Desenvolvedor Front-End & estudante de Análise e Desenvolvimento de 
 Sistemas.
-
-------------------------------------------------------------------------
-
-## 📄 Licença
-
-Este projeto está sob a licença **MIT** --- fique à vontade para usar e
-modificar.
